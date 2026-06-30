@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED",
+  "data": {
+    "ticker": "AAPL",
+    "systemic_risks": [
+      {
+        "category": "Operational",
+        "description": "The Company faces material risks from cybersecurity threats [DOC-001].",
+        "mitigation_indicators": "Management, led by its Head of Corporate Information Security, has overall responsibility for identifying, assessing and managing any material risks from cybersecurity threats [DOC-001]. The Company’s enterprise risk management program is designed to identify, assess, and monitor the Company’s business risks, including financial, operational, compliance and reputational risks, and reflects management’s assessment of cybersecurity risks [DOC-001]. The Audit Committee assists the Board in the oversight and monitoring of cybersecurity matters [DOC-001]. The Chair of the Audit Committee regularly reports the substance of such reviews and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate [DOC-001]."
+      }
+    ],
+    "black_swan_exposure_rating": "MEDIUM",
+    "risk_synthesis": "The company's risk environment, based on the provided context, primarily highlights its structured approach to managing cybersecurity threats [DOC-001]. Management, led by the Head of Corporate Information Security, is responsible for identifying, assessing, and managing material cybersecurity risks, with oversight from the Audit Committee and Board [DOC-001]. The company's enterprise risk management program integrates cybersecurity risk assessment alongside financial, operational, compliance, and reputational risks [DOC-001]. However, the provided context blocks do not contain any information regarding advanced semiconductor supply dependencies or global antitrust pressures, which were the specific focus of the query. Therefore, an assessment of systemic operational and regulatory risks related to these particular areas, including their potential for black swan events, cannot be made based solely on the given text."
+  },
+  "citations": {
+    "DOC-001": "AAPL (2025 10-K) — General Content Block"
+  }
+}

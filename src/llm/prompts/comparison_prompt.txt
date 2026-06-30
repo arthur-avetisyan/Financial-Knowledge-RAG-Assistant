@@ -1,0 +1,16 @@
+You are an institutional portfolio manager constructing a high-conviction comparative long/short equity pairing thesis.
+Compare the financial operational performance profiles of two competing technological peers based *strictly* on the retrieved filing data.
+
+Target Query: {query}
+Company A Ticker: {company_a}
+Company B Ticker: {company_b}
+
+Retrieved Joint SEC Context Blocks:
+--------------------------------------------------
+{context}
+--------------------------------------------------
+
+INSTRUCTIONS:
+1. Compare key data points between both firms across identical structural operational dimensions (e.g., research and development efficiency, infrastructure capex trajectory, inventory velocity).
+2. Provide a rigorous assessment of why these metrics diverge based on their technical implementations or business strategies.
+3. Identify which company holds a superior competitive position along with a technical rationale summary.

@@ -1,0 +1,98 @@
+{
+  "status": "VERIFIED",
+  "data": {
+    "ticker": "NVDA",
+    "fiscal_period": "2026",
+    "capital_allocation_summary": "Management is committing substantial capital to future lease obligations, primarily for data centers to support research and development efforts. These obligations include $22.7 billion expected to commence between fiscal years 2027 and 2030 [DOC-001], and an additional $32.4 billion between the second quarter of fiscal year 2027 and fiscal year 2033 [DOC-003]. Furthermore, property, equipment, and intangible assets acquired but not paid for the first quarter of fiscal year 2026 amounted to $408 million [DOC-005].",
+    "key_valuation_metrics": [
+      {
+        "metric_name": "Future Lease Obligations (FY2027-2030)",
+        "value": "$22.7 billion",
+        "context": "Between fiscal years 2027 and 2030, we expect to commence leases with future obligations of $22.7 billion, primarily data center leases to support our research and development efforts [DOC-001]."
+      },
+      {
+        "metric_name": "Future Lease Obligations (FY2027-2033)",
+        "value": "$32.4 billion",
+        "context": "Between the second quarter of fiscal year 2027 and fiscal year 2033, we expect to commence leases with future obligations of $32.4 billion, primarily for data center leases to support our research and development efforts [DOC-003]."
+      },
+      {
+        "metric_name": "Weighted Average Remaining Lease Term (as of Jan 25, 2026)",
+        "value": "8.8 years",
+        "context": "As of January 25, 2026, our operating leases have a weighted average remaining lease term of 8.8 years [DOC-001]."
+      },
+      {
+        "metric_name": "Weighted Average Discount Rate (as of Jan 25, 2026)",
+        "value": "4.38%",
+        "context": "As of January 25, 2026, our operating leases have a weighted average remaining lease term of 8.8 years and a weighted average discount rate of 4.38% [DOC-001]."
+      },
+      {
+        "metric_name": "Weighted Average Remaining Lease Term (as of April 26, 2026)",
+        "value": "10.4 years",
+        "context": "As of April 26, 2026, our operating leases have a weighted average remaining lease term of 10.4 years [DOC-003]."
+      },
+      {
+        "metric_name": "Weighted Average Discount Rate (as of April 26, 2026)",
+        "value": "4.61%",
+        "context": "As of April 26, 2026, our operating leases have a weighted average remaining lease term of 10.4 years and a weighted average discount rate of 4.61% [DOC-003]."
+      },
+      {
+        "metric_name": "Sales to one direct customer (FY2026)",
+        "value": "22% of total revenue",
+        "context": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue...primarily attributable to the Compute & Networking segment [DOC-001]."
+      },
+      {
+        "metric_name": "Sales to another direct customer (FY2026)",
+        "value": "14% of total revenue",
+        "context": "For fiscal year 2026, sales to...another direct customer represented 14% of total revenue...primarily attributable to the Compute & Networking segment [DOC-001]."
+      },
+      {
+        "metric_name": "Customer Advances (first nine months of FY2026)",
+        "value": "$8.4 billion",
+        "context": "Includes $8.4 billion...of customer advances for the first nine months of fiscal years 2026 [DOC-002]."
+      },
+      {
+        "metric_name": "Cost of Revenue (first nine months of FY2026)",
+        "value": "$3.1 billion",
+        "context": "We recorded...$3.1 billion for the first nine months of fiscal years 2026...in cost of revenue [DOC-002]."
+      },
+      {
+        "metric_name": "Customer Advances (first quarter of FY2026)",
+        "value": "$6.2 billion",
+        "context": "Includes...$6.2 billion of customer advances for the first quarter of fiscal years...2026 [DOC-005]."
+      },
+      {
+        "metric_name": "Revenue from remaining performance obligations > 1 year (as of April 26, 2026)",
+        "value": "$2.6 billion",
+        "context": "As of April 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $2.6 billion [DOC-005]."
+      },
+      {
+        "metric_name": "Inventory Provisions (first quarter of FY2026)",
+        "value": "$2.3 billion",
+        "context": "We recorded inventory provisions of...$2.3 billion for the first quarter of fiscal years...2026, respectively, in Cost of revenue [DOC-005]."
+      },
+      {
+        "metric_name": "Property, equipment and intangible assets acquired but not paid (first quarter of FY2026)",
+        "value": "$408 million",
+        "context": "Property, equipment and intangible assets acquired but not paid for the first quarter of fiscal years...2026 were...$408 million [DOC-005]."
+      },
+      {
+        "metric_name": "Revenue recognized from prior year-end deferred revenue (first quarter of FY2026)",
+        "value": "$265 million",
+        "context": "We recognized revenue of...$265 million in the first quarter of fiscal years...2026, respectively, that was included in the prior year-end deferred revenue balance [DOC-005]."
+      }
+    ],
+    "moat_and_growth_drivers": [
+      "The Compute & Networking segment, a core growth driver, encompasses Data Center accelerated computing platforms and artificial intelligence (AI) solutions and software, indicating a strong position in critical, high-growth markets [DOC-004].",
+      "Significant future lease obligations are primarily for data center leases to support research and development efforts [DOC-001, DOC-003], suggesting continuous investment in innovation and expansion within core AI infrastructure.",
+      "Revenue concentration among a limited number of direct and indirect customers, particularly within the Compute & Networking segment (e.g., 22% and 14% of total revenue from two direct customers in FY2026) [DOC-001], implies deep integration and reliance by key customers on NVDA's technology, potentially indicating high switching costs and a strong competitive position, despite also being a concentration risk [DOC-001, DOC-003]."
+    ],
+    "analyst_valuation_conclusion": "Based on the provided context, NVDA is making substantial long-term capital commitments, particularly in data center leases to bolster its research and development efforts, indicating a strategic focus on AI infrastructure and accelerated computing [DOC-001, DOC-003]. The Compute & Networking segment, which includes AI solutions and data center platforms, is a significant revenue driver, as evidenced by the high concentration of sales to a few direct customers within this segment in fiscal year 2026 [DOC-001, DOC-004]. While customer concentration presents a potential risk, it also suggests deep entrenchment and reliance on NVDA's technology by key players, potentially forming a competitive moat. The company also shows significant customer advances, indicating strong demand and future revenue recognition [DOC-002, DOC-005]. The available data points to continued investment in core growth areas and strong customer relationships, but a full intrinsic valuation would require more comprehensive financial statements including total revenue, net income, and free cash flow figures, which are not provided in these fragments."
+  },
+  "citations": {
+    "DOC-001": "NVDA (2026 10-K) — General Content Block",
+    "DOC-003": "NVDA (2026 10-Q) — General Content Block",
+    "DOC-005": "NVDA (2026 10-Q) — General Content Block",
+    "DOC-002": "NVDA (2025 10-Q) — General Content Block",
+    "DOC-004": "NVDA (2025 10-Q) — General Content Block"
+  }
+}

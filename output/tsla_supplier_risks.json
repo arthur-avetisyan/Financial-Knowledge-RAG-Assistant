@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED",
+  "data": {
+    "ticker": "TSLA",
+    "systemic_risks": [
+      {
+        "category": "Operational",
+        "description": "The company's information technology systems or data, or those of its service providers or customers or users, could be subject to cyber-attacks or other security incidents, which could result in data breaches, intellectual property theft, claims, litigation, regulatory investigations, significant liability, reputational damage and other adverse consequences [DOC-001]. This risk specifically extends to third parties such as vendors, suppliers, and other business partners associated with the company's use of third-party service providers [DOC-001].",
+        "mitigation_indicators": "As of 2025, the company's Information Security Management System has been certified to conform to the requirements of ISO/IEC 27001:2013 [DOC-001]. The risk management program assesses third-party risks and performs third-party risk management to identify and mitigate risks from third parties, including during new vendor onboarding and third-party cybersecurity compromise incidents [DOC-001]."
+      }
+    ],
+    "black_swan_exposure_rating": "LOW",
+    "risk_synthesis": "The company acknowledges and actively manages cybersecurity threats, particularly those stemming from its reliance on third-party vendors, suppliers, and business partners [DOC-001]. Mitigation strategies include a certified Information Security Management System (ISO/IEC 27001:2013 as of 2025) and a dedicated third-party risk management program that covers new vendor onboarding and incident response for cybersecurity compromises [DOC-001]. These measures aim to reduce the likelihood and impact of data breaches, intellectual property theft, and other adverse consequences [DOC-001]. The provided context, however, does not offer information on other types of supply chain or supplier reliance risks, such as concentration risks, raw material availability, or geopolitical disruptions affecting physical supply chains."
+  },
+  "citations": {
+    "DOC-001": "TSLA (2026 10-K) — General Content Block"
+  }
+}

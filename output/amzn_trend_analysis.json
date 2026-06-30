@@ -1,0 +1,19 @@
+{
+  "status": "VERIFIED",
+  "data": {
+    "ticker": "AMZN",
+    "core_trajectories": [
+      {
+        "subject": "Property and equipment added under finance leases",
+        "direction": "INCREASING",
+        "percentage_or_basis_change": "From $182 million in Q3 2024 to $432 million in Q3 2025, and from $324 million for the nine months ended September 30, 2024 to $507 million for the nine months ended September 30, 2025 [DOC-001]",
+        "underlying_drivers": "Technology infrastructure assets, which are included in property and equipment, net, net additions, and the depreciation and amortization expense on these assets, are allocated among the segments based on usage, with the majority allocated to the AWS segment [DOC-001, DOC-002]"
+      }
+    ],
+    "operational_headwinds": [],
+    "forward_looking_guidance_summary": "The Company's CODM uses forecasts and other non-financial information in the annual budgeting process [DOC-003, DOC-004, DOC-005]. However, no specific forward-looking guidance, macro outlook, or forward run-rate expectations are explicitly provided in the context blocks."
+  },
+  "citations": {
+    "DOC-001": "AMZN (2025 10-Q) — General Content Block"
+  }
+}

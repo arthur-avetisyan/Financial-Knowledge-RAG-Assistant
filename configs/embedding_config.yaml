@@ -1,0 +1,11 @@
+embedding:
+  model_name: "BAAI/bge-base-en-v1.5"
+  device: "auto"              # Options: auto, cuda, mps, cpu
+  batch_size: 32              # Optimal size for keeping memory footprint clean
+  normalize_embeddings: true  # Enforces L2 normalization for fast Dot Product similarity
+  max_sequence_length: 512    # BGE hard context sequence window limit
+
+storage:
+  output_dir: "data/embeddings"
+
+
